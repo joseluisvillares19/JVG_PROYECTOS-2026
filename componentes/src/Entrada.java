@@ -27,7 +27,6 @@ public class Entrada {
         System.out.print("Quinta linea\n");
         System.out.println("la suma "+9+" y "+6+" tiene como resultado"+(9+6));
 
-
     }
 
 
