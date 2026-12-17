@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ChangeListManager">
+    <list default="true" id="a353c332-529a-41e7-8151-2f1318378221" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/../../../../PRYECTO MASTER WEB/prueba.ipynb" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../Pepinos/index.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../Pepinos/pepino.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../README.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../bloc de notas.txt.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../comics.jpeg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../componentes/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../componentes/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../componentes/.idea/inspectionProfiles/Project_Default.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../componentes/.idea/misc.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../componentes/.idea/modules.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../componentes/.idea/vcs.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../componentes/componentes.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../componentes/src/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../componentes/src/.idea/misc.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../componentes/src/.idea/modules.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../componentes/src/.idea/vcs.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../componentes/src/Entrada.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../componentes/src/componentes.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../index.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../style.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../telefono.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../ubicacion-ficticia.svg" beforeDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/../../../.." />
+  </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "joseluisvillares19"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/joseluisvillares19/JVG_PROYECTOS-2026",
+    "accountId": "b55dab51-0497-4544-b33e-1e63aea225de"
+  }
+}]]></component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 1,
+  "fromUser": false
+}]]></component>
+  <component name="ProjectId" id="3NZ5MtGForZyWWcrrfuD7QokQhx" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "git-widget-placeholder": "main",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "C:/Users/siule/Desktop/mpocmdam/mpocmdam/mpocmdam/src/mpo_prueba",
+    "settings.editor.selected.configurable": "proofread"
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-ac68fc9d2b05-intellij.indexing.shared.core-IU-263.7307.200" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="a353c332-529a-41e7-8151-2f1318378221" name="Changes" comment="" />
+      <created>1797441707197</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1797441707197</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
